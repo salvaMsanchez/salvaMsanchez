@@ -25,10 +25,10 @@ Creo productos digitales para móvil y web, y cada vez me centro más en integra
 ### Últimos artículos
 
 <!-- BLOG-POST-LIST:START -->
+- [Por qué los agentes de IA no terminan una jornada de trabajo en ORGWorld](https://salvamoreno.com/blog/orgworld-agentes-jornada-entera/)
+- [Freehand y el arnés mínimo para agentes de IA](https://salvamoreno.com/blog/arnes-minimo-freehand-agentes/)
 - [Cómo verificar una migración hecha por agentes, con el caso de la Messages API](https://salvamoreno.com/blog/verificador-migracion-api-rust-agentes/)
 - [Sandbox para agentes de código, el del sistema operativo y el externo](https://salvamoreno.com/blog/perimetro-agente-sandbox-sistema/)
-- [Qué memoria le sirve a un agente de IA](https://salvamoreno.com/blog/que-memoria-le-sirve-a-un-agente/)
-- [Cuándo quitar reglas del CLAUDE.md y de la memoria de un agente](https://salvamoreno.com/blog/cuando-quitar-reglas-claude-md-memoria-agente/)
 <!-- BLOG-POST-LIST:END -->
 
 ### Tecnologías
